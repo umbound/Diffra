@@ -4,9 +4,9 @@
   "status": "complete",
   "subject": {
     "kind": "git-repository",
-    "id": "repo:rtkelly-labs/Parquet.SourceGenerator",
+    "id": "repo:umbound/Parquet.SourceGenerator",
     "commit": "06d1f40000000000000000000000000000000000",
-    "repository": "https://github.com/rtkelly-labs/Parquet.SourceGenerator"
+    "repository": "https://github.com/umbound/Parquet.SourceGenerator"
   },
   "project": {
     "scope": "parquet-sourcegenerator/benchmarks",

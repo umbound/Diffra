@@ -48,7 +48,7 @@ pull request, or the protocol tests fail.
      If you work from a fork, add the Diffra repository as `upstream` once, then rebase on it:
 
      ```bash
-     git remote add upstream https://github.com/rtkelly-labs/Diffra.git
+     git remote add upstream https://github.com/umbound/Diffra.git
      git fetch upstream
      git rebase upstream/main
      ```
@@ -61,5 +61,5 @@ pull request, or the protocol tests fail.
 
 ## Reporting Issues
 
-- **Bug Reports**: Please use the [Bug Report](https://github.com/rtkelly-labs/Diffra/issues/new?template=bug_report.yml) form. Provide exact reproduction steps and system versions.
-- **Feature Requests**: Please use the [Feature Request](https://github.com/rtkelly-labs/Diffra/issues/new?template=feature_request.yml) form.
+- **Bug Reports**: Please use the [Bug Report](https://github.com/umbound/Diffra/issues/new?template=bug_report.yml) form. Provide exact reproduction steps and system versions.
+- **Feature Requests**: Please use the [Feature Request](https://github.com/umbound/Diffra/issues/new?template=feature_request.yml) form.

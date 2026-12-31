@@ -24,7 +24,7 @@ public static class CloudEventsTests
 
         var cloudEvent = new DiffraCloudEvent(
             Id: "sha256:1111111111111111111111111111111111111111111111111111111111111111",
-            Source: "diffra://repo/rtkelly-labs/Diffra/subject/diffra/core",
+            Source: "diffra://repo/umbound/Diffra/subject/diffra/core",
             Type: DiffraCloudEvent.EvidenceEventType,
             Time: now,
             DataSchema: "https://diffra.dev/schemas/evidence-v1.schema.json",
@@ -65,7 +65,7 @@ public static class CloudEventsTests
 
         var ce = DiffraCloudEvent.FromAssessment(
             assessment,
-            repo: "rtkelly-labs/Diffra",
+            repo: "umbound/Diffra",
             branch: "feature/cas-bundles",
             commit: "6666666666666666666666666666666666666666",
             pr: 12);

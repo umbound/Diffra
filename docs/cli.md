@@ -256,7 +256,7 @@ diffra arch diff --baseline <file> --candidate <file> [--target <id>] [--baselin
 
 - `convert` normalizes SCIP binary Protobuf indexes (`.scip`), `dependency-cruiser --output-type json`, `go list -json ./...`, or JGF v2.1 JSON into canonical `schemas/arch-graph-v1.schema.json` output, computing deterministic Tarjan SCC cycles (`cycle:<sha256[..12]>`) and Robert Martin instability.
 - `view` renders the current system state as a static-safe HTML page (with embedded layered-DAG SVG), standalone SVG, Markdown summary, or canonical JGF v2.1 JSON.
-- `diff` compares baseline and candidate graphs and renders both **System + Diff overlay** and **Current system state** views in zero-JS HTML (`@rtkelly-labs/design-system` tokens), SVG, Markdown, PR Comment (`comment`), token-budgeted Agent Markdown (`agent`), or a verified `delta-v1.schema.json` document (`delta`).
+- `diff` compares baseline and candidate graphs and renders both **System + Diff overlay** and **Current system state** views in zero-JS HTML (`@umbound/design-system` tokens), SVG, Markdown, PR Comment (`comment`), token-budgeted Agent Markdown (`agent`), or a verified `delta-v1.schema.json` document (`delta`).
 
 ## Self-verification
 

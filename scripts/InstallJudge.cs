@@ -35,7 +35,7 @@ var nupkgPath = Path.Combine(cacheDir, nupkgName);
 if (!File.Exists(nupkgPath) || new FileInfo(nupkgPath).Length == 0)
 {
     Console.WriteLine($"Downloading {packageId} v{version} from GitHub Releases...");
-    var repo = Environment.GetEnvironmentVariable("GITHUB_REPOSITORY") ?? "rtkelly-labs/Diffra";
+    var repo = Environment.GetEnvironmentVariable("GITHUB_REPOSITORY") ?? "umbound/Diffra";
     var ghArgs = new List<string> { "release", "download", $"v{version}", "--repo", repo, "--pattern", nupkgName, "--dir", cacheDir };
 
     var dlCode = RunProcess("gh", ghArgs.ToArray());

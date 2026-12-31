@@ -6,7 +6,7 @@ namespace Diffra.Protocol;
 
 /// <summary>
 /// Renders deterministic architecture graph reports for both current system state and commit-to-commit
-/// diffs in HTML (zero-JS, <c>@rtkelly-labs/design-system</c> tokens, embedded SVG), standalone SVG,
+/// diffs in HTML (zero-JS, <c>@umbound/design-system</c> tokens, embedded SVG), standalone SVG,
 /// Markdown, PR Comment, and token-budgeted Agent Markdown.
 /// </summary>
 public static class ArchGraphReportRenderer

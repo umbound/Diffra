@@ -1,8 +1,8 @@
 # Diffra Agent Continuation Handover
 
 **Date**: 2026-09-28  
-**Repository**: `rtkelly-labs/Diffra`  
-**GitHub**: `rtkelly-labs/Diffra`  
+**Repository**: `umbound/Diffra`  
+**GitHub**: `umbound/Diffra`  
 **Current Branch**: `feature/graph-host`  
 **Base Branch for PR #20**: `feature/cas-bundles`  
 **Primary Language/Runtime**: .NET 10 (`10.0.403` pinned in `global.json`, C# 13)
@@ -23,19 +23,19 @@ Diffra is an independent .NET repository for **typed evidence, trusted baselines
 
 ---
 
-## 2. Active Stack on GitHub (`rtkelly-labs/Diffra`)
+## 2. Active Stack on GitHub (`umbound/Diffra`)
 
 All previous milestones are stacked, reviewed, tested, and tracked on GitHub:
 
 | PR / Branch | Target Base | Status | Description |
 |---|---|---|---|
-| **[PR #2](https://github.com/rtkelly-labs/Diffra/pull/2)** | `main` | Open (Green) | Phase 0: Protocol contracts, draft 2020-12 schemas, the first decision records (since removed). |
-| **[PR #3](https://github.com/rtkelly-labs/Diffra/pull/3)** | `feature/protocol-contracts` | Open (Green) | Phase 1.1: Canonical JSON identity, SHA-256 payload hashing (`Diffra.Protocol`). |
-| **[PR #4](https://github.com/rtkelly-labs/Diffra/pull/4)** | `feature/protocol-library` | Open (Green) | Phase 1.2: File-to-file CLI commands (`collect`, `diff`, `eval`, `report`). |
-| **[PR #5](https://github.com/rtkelly-labs/Diffra/pull/5)** | `feature/file-cli` | Open (Green) | Phase 1.3: Sample project workflow and end-to-end integration tests. |
-| **[PR #1](https://github.com/rtkelly-labs/Diffra/pull/1)** | `feature/sample-workflow` | Open (Green) | Phase 1.4: Current vision, docs publication plan, artifact delivery design. |
-| **[PR #12](https://github.com/rtkelly-labs/Diffra/pull/12)** | `feature/bootstrap` | Open (Green) | Phase 1.6 + CI: CAS, portable bundles, design system reporting, review server, dogfooding, pre-release package `Diffra.Cli.0.1.0-preview.1.nupkg`, decision records 0006–0009 (since removed). |
-| **[PR #20](https://github.com/rtkelly-labs/Diffra/pull/20)** | `feature/cas-bundles` | Open (Green) | Phase 2: Graph composition host, DAG validation, cascading fault isolation, external command adapter ([Issue #9](https://github.com/rtkelly-labs/Diffra/issues/9)). |
+| **[PR #2](https://github.com/umbound/Diffra/pull/2)** | `main` | Open (Green) | Phase 0: Protocol contracts, draft 2020-12 schemas, the first decision records (since removed). |
+| **[PR #3](https://github.com/umbound/Diffra/pull/3)** | `feature/protocol-contracts` | Open (Green) | Phase 1.1: Canonical JSON identity, SHA-256 payload hashing (`Diffra.Protocol`). |
+| **[PR #4](https://github.com/umbound/Diffra/pull/4)** | `feature/protocol-library` | Open (Green) | Phase 1.2: File-to-file CLI commands (`collect`, `diff`, `eval`, `report`). |
+| **[PR #5](https://github.com/umbound/Diffra/pull/5)** | `feature/file-cli` | Open (Green) | Phase 1.3: Sample project workflow and end-to-end integration tests. |
+| **[PR #1](https://github.com/umbound/Diffra/pull/1)** | `feature/sample-workflow` | Open (Green) | Phase 1.4: Current vision, docs publication plan, artifact delivery design. |
+| **[PR #12](https://github.com/umbound/Diffra/pull/12)** | `feature/bootstrap` | Open (Green) | Phase 1.6 + CI: CAS, portable bundles, design system reporting, review server, dogfooding, pre-release package `Diffra.Cli.0.1.0-preview.1.nupkg`, decision records 0006–0009 (since removed). |
+| **[PR #20](https://github.com/umbound/Diffra/pull/20)** | `feature/cas-bundles` | Open (Green) | Phase 2: Graph composition host, DAG validation, cascading fault isolation, external command adapter ([Issue #9](https://github.com/umbound/Diffra/issues/9)). |
 
 ---
 
@@ -72,7 +72,7 @@ All previous milestones are stacked, reviewed, tested, and tracked on GitHub:
 
 ---
 
-## 4. Immediate Next Step: Phase 3 ([Issue #10](https://github.com/rtkelly-labs/Diffra/issues/10))
+## 4. Immediate Next Step: Phase 3 ([Issue #10](https://github.com/umbound/Diffra/issues/10))
 
 The next phase to implement is **Phase 3: Baselines, Git merge-base resolver, typed complexity, and promotion controls**:
 
@@ -128,16 +128,16 @@ dotnet pack src/Cli/Diffra.Cli.csproj -c Release -o artifacts/package
 ## 6. Complete Roadmap & GitHub Issue Reference
 
 - **Active Milestones**:
-  - [x] **Phase 1.6**: Local CAS and portable bundles ([Issue #7](https://github.com/rtkelly-labs/Diffra/issues/7)) — merged in PR #12.
-  - [x] **Phase 1.7**: Review bundle presentation and local server ([Issue #8](https://github.com/rtkelly-labs/Diffra/issues/8)) — merged in PR #12.
-  - [x] **Phase 2**: Graph composition host, DAG validation, external command adapter ([Issue #9](https://github.com/rtkelly-labs/Diffra/issues/9)) — implemented in [PR #20](https://github.com/rtkelly-labs/Diffra/pull/20).
-  - [ ] **Phase 3**: Baselines, Git merge-base resolver, typed complexity, promotion controls ([Issue #10](https://github.com/rtkelly-labs/Diffra/issues/10)) — **UP NEXT**.
-  - [ ] **Phase 5**: Prove protocol with first adopter Parquet.SourceGenerator ([Issue #11](https://github.com/rtkelly-labs/Diffra/issues/11)).
+  - [x] **Phase 1.6**: Local CAS and portable bundles ([Issue #7](https://github.com/umbound/Diffra/issues/7)) — merged in PR #12.
+  - [x] **Phase 1.7**: Review bundle presentation and local server ([Issue #8](https://github.com/umbound/Diffra/issues/8)) — merged in PR #12.
+  - [x] **Phase 2**: Graph composition host, DAG validation, external command adapter ([Issue #9](https://github.com/umbound/Diffra/issues/9)) — implemented in [PR #20](https://github.com/umbound/Diffra/pull/20).
+  - [ ] **Phase 3**: Baselines, Git merge-base resolver, typed complexity, promotion controls ([Issue #10](https://github.com/umbound/Diffra/issues/10)) — **UP NEXT**.
+  - [ ] **Phase 5**: Prove protocol with first adopter Parquet.SourceGenerator ([Issue #11](https://github.com/umbound/Diffra/issues/11)).
 - **Feature Wishlist**:
-  - **[Issue #13](https://github.com/rtkelly-labs/Diffra/issues/13)**: Standardized Code Coverage Ingestion & Quality Gating.
-  - **[Issue #14](https://github.com/rtkelly-labs/Diffra/issues/14)**: Longitudinal Metrics, Time-Series Projections & Evolution Graphing.
-  - **[Issue #15](https://github.com/rtkelly-labs/Diffra/issues/15)**: Performance Benchmarks & Statistical Latency Distributions.
-  - **[Issue #16](https://github.com/rtkelly-labs/Diffra/issues/16)**: Binary Footprint, Package Bundle Size & Dependency Tree Budgeting.
-  - **[Issue #17](https://github.com/rtkelly-labs/Diffra/issues/17)**: Visual Regression & Perceptual Image Diffing.
-  - **[Issue #18](https://github.com/rtkelly-labs/Diffra/issues/18)**: Wide Structured Events (OTel Emission) & Intertwined Main/PR Object Storage.
-  - **[Issue #19](https://github.com/rtkelly-labs/Diffra/issues/19)**: CNCF CloudEvents Specification & Event-Driven Webhooks.
+  - **[Issue #13](https://github.com/umbound/Diffra/issues/13)**: Standardized Code Coverage Ingestion & Quality Gating.
+  - **[Issue #14](https://github.com/umbound/Diffra/issues/14)**: Longitudinal Metrics, Time-Series Projections & Evolution Graphing.
+  - **[Issue #15](https://github.com/umbound/Diffra/issues/15)**: Performance Benchmarks & Statistical Latency Distributions.
+  - **[Issue #16](https://github.com/umbound/Diffra/issues/16)**: Binary Footprint, Package Bundle Size & Dependency Tree Budgeting.
+  - **[Issue #17](https://github.com/umbound/Diffra/issues/17)**: Visual Regression & Perceptual Image Diffing.
+  - **[Issue #18](https://github.com/umbound/Diffra/issues/18)**: Wide Structured Events (OTel Emission) & Intertwined Main/PR Object Storage.
+  - **[Issue #19](https://github.com/umbound/Diffra/issues/19)**: CNCF CloudEvents Specification & Event-Driven Webhooks.

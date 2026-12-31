@@ -1,6 +1,6 @@
 # Graph Host, DAG Validation, and External Command Adapter Implementation Plan
 
-> **Goal**: Implement Phase 2 of `PLAN.md` ([Issue #9](https://github.com/rtkelly-labs/Diffra/issues/9)): explicit code-first registration, DAG cycle/type validation, stable execution with cascading fault status, an external command adapter with bounded I/O, and cross-ecosystem fixtures.
+> **Goal**: Implement Phase 2 of `PLAN.md` ([Issue #9](https://github.com/umbound/Diffra/issues/9)): explicit code-first registration, DAG cycle/type validation, stable execution with cascading fault status, an external command adapter with bounded I/O, and cross-ecosystem fixtures.
 
 ## Proposed Architecture
 

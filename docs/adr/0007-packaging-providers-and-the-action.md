@@ -24,7 +24,7 @@ intended direction.
 5. **Optional converters are separate .NET programs** outside the native CI build. Diffra does not
    take on making third-party libraries work under ahead-of-time compilation.
 6. **The Action's metadata file sits at the root of this repository.** Adopters reference
-   `rtkelly-labs/Diffra@<commit>`. Action and CLI releases share tags.
+   `umbound/Diffra@<commit>`. Action and CLI releases share tags.
 
 ## Not yet decided
 

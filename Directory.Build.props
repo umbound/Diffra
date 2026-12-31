@@ -10,7 +10,7 @@
     <Version>0.0.1-alpha.1</Version>
     <Authors>Ryan Kelly</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <RepositoryUrl>https://github.com/rtkelly-labs/Diffra</RepositoryUrl>
+    <RepositoryUrl>https://github.com/umbound/Diffra</RepositoryUrl>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <ContinuousIntegrationBuild Condition="'$(GITHUB_ACTIONS)' == 'true'">true</ContinuousIntegrationBuild>
   </PropertyGroup>

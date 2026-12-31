@@ -37,7 +37,7 @@ public sealed record ArchLayoutEdge(
     double DipX,
     string SvgPath);
 
-/// <summary>Deterministic top-to-bottom layered DAG layout mirroring <c>@rtkelly-labs/design-system</c> geometry.</summary>
+/// <summary>Deterministic top-to-bottom layered DAG layout mirroring <c>@umbound/design-system</c> geometry.</summary>
 public sealed record ArchGraphLayoutResult(
     IReadOnlyList<ArchLayoutBand> Bands,
     IReadOnlyList<ArchLayoutNode> Nodes,

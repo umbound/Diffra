@@ -17,8 +17,8 @@ Diffra is not yet published to NuGet.org; publication to NuGet.org will come in 
 Download the package and `SHA256SUMS` from the release:
 
 ```sh
-curl -sSLO https://github.com/rtkelly-labs/Diffra/releases/download/v0.0.1-alpha.1/Diffra.Cli.0.0.1-alpha.1.nupkg
-curl -sSLO https://github.com/rtkelly-labs/Diffra/releases/download/v0.0.1-alpha.1/SHA256SUMS
+curl -sSLO https://github.com/umbound/Diffra/releases/download/v0.0.1-alpha.1/Diffra.Cli.0.0.1-alpha.1.nupkg
+curl -sSLO https://github.com/umbound/Diffra/releases/download/v0.0.1-alpha.1/SHA256SUMS
 
 # Verify checksum
 sha256sum --check --ignore-missing SHA256SUMS
@@ -48,8 +48,8 @@ Download the archive and `SHA256SUMS` from the release:
 
 ```sh
 # Example for linux-x64
-curl -sSLO https://github.com/rtkelly-labs/Diffra/releases/download/v0.0.1-alpha.1/diffra-0.0.1-alpha.1-linux-x64.tar.gz
-curl -sSLO https://github.com/rtkelly-labs/Diffra/releases/download/v0.0.1-alpha.1/SHA256SUMS
+curl -sSLO https://github.com/umbound/Diffra/releases/download/v0.0.1-alpha.1/diffra-0.0.1-alpha.1-linux-x64.tar.gz
+curl -sSLO https://github.com/umbound/Diffra/releases/download/v0.0.1-alpha.1/SHA256SUMS
 
 # Verify checksum
 sha256sum --check --ignore-missing SHA256SUMS

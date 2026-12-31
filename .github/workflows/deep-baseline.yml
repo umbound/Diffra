@@ -30,11 +30,11 @@ jobs:
   publish:
     name: publish deep baseline
     if: >-
-      github.repository == 'rtkelly-labs/Diffra' &&
+      github.repository == 'umbound/Diffra' &&
       github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'schedule' &&
       github.event.workflow_run.head_branch == 'main' &&
-      github.event.workflow_run.head_repository.full_name == 'rtkelly-labs/Diffra'
+      github.event.workflow_run.head_repository.full_name == 'umbound/Diffra'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

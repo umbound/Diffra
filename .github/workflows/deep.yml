@@ -61,8 +61,8 @@ permissions:
 # cancelled, so no other run can cancel it or make it wait. The same predicate is repeated in
 # the validate job, because workflow-level env is not available here.
 concurrency:
-  group: ${{ (format('{0}', inputs.strict) == 'false' && startsWith(github.workflow_ref, 'rtkelly-labs/Diffra/.github/workflows/deep.yml@')) && format('deep-adhoc-{0}', github.ref) || format('deep-strict-{0}', github.run_id) }}
-  cancel-in-progress: ${{ format('{0}', inputs.strict) == 'false' && startsWith(github.workflow_ref, 'rtkelly-labs/Diffra/.github/workflows/deep.yml@') }}
+  group: ${{ (format('{0}', inputs.strict) == 'false' && startsWith(github.workflow_ref, 'umbound/Diffra/.github/workflows/deep.yml@')) && format('deep-adhoc-{0}', github.ref) || format('deep-strict-{0}', github.run_id) }}
+  cancel-in-progress: ${{ format('{0}', inputs.strict) == 'false' && startsWith(github.workflow_ref, 'umbound/Diffra/.github/workflows/deep.yml@') }}
 
 defaults:
   run:
@@ -101,7 +101,7 @@ jobs:
           # Same predicate as the concurrency block: non-strict needs strict=false AND a
           # direct run of this repository's deep.yml. A caller can leak `strict` but not
           # github.workflow_ref.
-          NON_STRICT: ${{ format('{0}', inputs.strict) == 'false' && startsWith(github.workflow_ref, 'rtkelly-labs/Diffra/.github/workflows/deep.yml@') }}
+          NON_STRICT: ${{ format('{0}', inputs.strict) == 'false' && startsWith(github.workflow_ref, 'umbound/Diffra/.github/workflows/deep.yml@') }}
           STRICT_INPUT: ${{ format('{0}', inputs.strict) }}
           TOP_LEVEL_WORKFLOW: ${{ github.workflow_ref }}
           TARGET_INPUT: ${{ inputs.target }}
@@ -877,7 +877,7 @@ jobs:
           # Record (no judging) only for the nightly run of this repository's own deep.yml on
           # main. A called run's workflow_ref names the caller, so a release or any other
           # caller never records; nor does a dispatch, a branch or a fork.
-          DEEP_EVIDENCE_RECORD: ${{ needs.validate.outputs.strict == 'true' && github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.workflow_ref == 'rtkelly-labs/Diffra/.github/workflows/deep.yml@refs/heads/main' }}
+          DEEP_EVIDENCE_RECORD: ${{ needs.validate.outputs.strict == 'true' && github.event_name == 'schedule' && github.ref == 'refs/heads/main' && github.workflow_ref == 'umbound/Diffra/.github/workflows/deep.yml@refs/heads/main' }}
         run: dotnet run scripts/DeepEvidence.cs -- evidence temp/deep-evidence
 
       - name: Upload deep Evidence artifact

@@ -27,7 +27,7 @@ lands on `main`:
 1. Add a `diffra` project entry and a developer-tools section to the portal
    registry, home page, and navigation. Keep Diffra out of Parquet counts and
    Parquet-specific copy.
-2. Make the build obtain Diffra from `rtkelly-labs/Diffra` at a recorded commit.
+2. Make the build obtain Diffra from `umbound/Diffra` at a recorded commit.
    A pinned checkout in the deploy workflow or a committed ingest manifest can
    provide that input. Fail the build when a required source is missing rather
    than emitting stub pages.

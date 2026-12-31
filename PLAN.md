@@ -15,12 +15,12 @@ on. The work below is ordered to make the first adoption possible as early as po
 
 Diffra is adopted by these public repositories, in this order:
 
-1. [rtkelly-labs/github-actions](https://github.com/rtkelly-labs/github-actions) (Python): one CI
+1. [umbound/github-actions](https://github.com/umbound/github-actions) (Python): one CI
    workflow running Ruff, mypy and pytest. It proves the simple path.
-2. [rtkelly-labs/Parquet.SourceGenerator](https://github.com/rtkelly-labs/Parquet.SourceGenerator)
+2. [umbound/Parquet.SourceGenerator](https://github.com/umbound/Parquet.SourceGenerator)
    (C#): many workflow files, including benchmarks, mutation testing and fuzzing. It needs
    collection across workflow files.
-3. [rtkelly-labs/mermaid-toolkit](https://github.com/rtkelly-labs/mermaid-toolkit) (TypeScript):
+3. [umbound/mermaid-toolkit](https://github.com/umbound/mermaid-toolkit) (TypeScript):
    Vitest with coverage and benchmarks, and Biome for linting. Check what Biome can emit first.
 
 After those three, one installation in a repository the owner does not own, judged by that team,
